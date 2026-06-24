@@ -1,0 +1,3 @@
+sprite_index = spr_border_anim_normal_2
+audio_stop_sound(snd_generic_1_longer)
+io_clear()

@@ -1,0 +1,2 @@
+audio_stop_sound(snd_generic_1_longer)
+instance_destroy()

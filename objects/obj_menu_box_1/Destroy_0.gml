@@ -1,0 +1,1 @@
+instance_destroy(obj_draw_stats_1)

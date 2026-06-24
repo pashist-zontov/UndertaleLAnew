@@ -1,0 +1,1 @@
+vol = audio_sound_get_gain(snd_confined_to_these_walls)

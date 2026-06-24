@@ -1,0 +1,1 @@
+if obj_player.block_movement {instance_destroy(obj_achievement)}

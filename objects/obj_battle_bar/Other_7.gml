@@ -1,0 +1,1 @@
+sprite_index = idle_sprites[mode_cur]

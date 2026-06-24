@@ -1,0 +1,1 @@
+obj_player.ts_collision = layer_tilemap_get_id("collision")

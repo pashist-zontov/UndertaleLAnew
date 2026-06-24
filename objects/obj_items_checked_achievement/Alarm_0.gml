@@ -1,0 +1,1 @@
+if obj_player.block_movement {obj_achievement.extend = 0}

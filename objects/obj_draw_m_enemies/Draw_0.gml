@@ -1,0 +1,1 @@
+draw_text(290, 302, obj_dialogue.actions[1].found ? "Alexis" : "Royal Guard")

@@ -1,0 +1,1 @@
+alarm[1] = game_get_speed*0.001
